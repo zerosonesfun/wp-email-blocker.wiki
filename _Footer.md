@@ -1,1 +1,1 @@
-This is the footer.
+[Get the plugin](https://github.com/zerosonesfun/wp-email-blocker/releases).
