@@ -1,0 +1,1 @@
+Welcome to the wp-email-blocker wiki! Because spam registrations suck.
