@@ -1,4 +1,4 @@
-The following consolidates 100 known disposable or spam-associated email domains.
+The following consolidates 100 known disposable or spam-associated email domains. By enabling the appropriate setting, this list gets included along with any other domains/emails you add while setting up the WP Email Blocker plugin. If you want to add a domain to this list, [create an issue](https://github.com/zerosonesfun/wp-email-blocker/issues).
 
 * 10minutemail.com
 * 1secmail.com
